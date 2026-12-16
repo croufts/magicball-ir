@@ -1,0 +1,6 @@
+# Captures caméra et vidéo (191 Mo)
+captures/
+*.log
+__pycache__/
+# Scans du manuel Lumino (droits du fabricant)
+documentation/
